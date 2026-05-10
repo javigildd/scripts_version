@@ -15,12 +15,11 @@ Latest published version of each of javigildd's commercial AE scripts. Each pane
 {
   "name": "Sidekick",
   "version": "0.1.42",
-  "repo": "https://github.com/javigildd/sidekick",
   "updated": "2026-05-10"
 }
 ```
 
-`version` is the only field the panel reads. The rest is bookkeeping.
+`version` is the only field the panel reads. The rest is bookkeeping. Do not add a `repo` (or any link back to the source repo) — these JSONs are public; we don't want to hand scrapers a map to the source.
 
 ## Raw URL pattern
 
